@@ -31,4 +31,4 @@
 
 ---
 
-**联系方式**：<a href="mailto:clun@duck.com">clun@duck.com</a>（如需内容移除或合作，请注明事由）
+**联系方式**：<a href="mailto:wu918518@gmail.com">wu918518@gmail.com</a>（如需内容移除或合作，请注明事由）
