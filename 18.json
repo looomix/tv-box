@@ -1,7 +1,7 @@
 {
   "sites": [
     {
-      "key": "点播源",
+      "key": "xy1",
       "name": "森林资源(好）",
       "type": 1,
       "api": "https://slapibf.com/api.php/provide/vod/?ac=list",
@@ -10,7 +10,7 @@
       "filterable": 0
     },
     {
-      "key": "点播源",
+      "key": "xy2",
       "name": "奥斯卡资源",
       "type": 1,
       "api": "https://aosikazy.com/api.php/provide/vod/?ac=list",
@@ -19,7 +19,7 @@
       "filterable": 0
     },
     {
-      "key": "点播源",
+      "key": "xy3",
       "name": "色逼资源站",
       "type": 1,
       "api": "https://apilsbzy1.com/api.php/provide/vod/?ac=list",
@@ -28,7 +28,7 @@
       "filterable": 0
     },
     {
-      "key": "点播源",
+      "key": "xy4",
       "name": "雞坤資源",
       "type": 0,
       "api": "https://jkunzyapi.com/api.php/seaxml/vod/at/xml",
@@ -37,7 +37,7 @@
       "filterable": 1
     },
     {
-      "key": "点播源",
+      "key": "xy5",
       "name": "越南資源",
       "type": 1,
       "api": "https://api.sexnguon.com/api.php/provide/vod/？ac=list",
@@ -46,7 +46,7 @@
       "filterable": 1
     },
     {
-      "key": "点播源",
+      "key": "xy6",
       "name": "富二代资源（好）",
       "type": 1,
       "api": "http://f2dcj6.com/sapi?ac=list",
@@ -55,7 +55,7 @@
       "filterable": 1
     },
     {
-      "key": "点播源",
+      "key": "xy7",
       "name": "橘猫资源",
       "type": 1,
       "api": "https://to.to-long.com/api.php/provide/vod/?ac=list",
@@ -64,7 +64,7 @@
       "filterable": 1
     },
     {
-      "key": "点播源",
+      "key": "xy8",
       "name": "玉兔资源",
       "type": 1,
       "api": "https://yutuzy3.com/api.php/provide/vod/?ac=list",
@@ -73,7 +73,7 @@
       "filterable": 1
     },
     {
-      "key": "点播源",
+      "key": "xy9",
       "name": "辣椒潮吹",
       "type": 1,
       "api": "https://apilj.com/api.php/provide/vod/at/json",
@@ -82,7 +82,7 @@
       "filterable": 1
     },
     {
-      "key": "点播源",
+      "key": "xy10",
       "name": "(18+)JAV名优",
       "type": 1,
       "api": "http://mygzycj.com/api.php?ac=list",
@@ -91,7 +91,7 @@
       "filterable": 1
     },
     {
-      "key": "点播源",
+      "key": "xy11",
       "name": "鲨鱼影视",
       "type": 1,
       "api": "https://shayuapi.com/api.php/provide/vod/at/json/",
@@ -100,7 +100,7 @@
       "filterable": 1
     },
     {
-      "key": "点播源",
+      "key": "xy12",
       "name": "易看资源",
       "type": 3,
       "api": "https://api.yikanapi.com/api.php/provide/vod/",
