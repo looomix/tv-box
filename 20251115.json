@@ -21,7 +21,7 @@
     {
       "key": "黄色仓库",
       "name": "黄色仓库",
-      "type": 1,
+      "type": 3,
       "api": "https://jx.bfhsck.com/m3u8/?url=",
       "searchable": 1,
       "quickSearch": 1,
@@ -75,7 +75,7 @@
     {
       "key": "大地资源",
       "name": "大地资源",
-      "type": 0,
+      "type": 3,
       "api": "https://dadiapi.com/api.php",
       "searchable": 1,
       "quickSearch": 1,
